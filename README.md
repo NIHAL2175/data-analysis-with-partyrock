@@ -1,11 +1,13 @@
 # 📊 Data Analysis with PartyRock
 
-> A data analysis project built with Amazon PartyRock that transforms datasets into meaningful insights, trends, patterns, and structured reports through interactive analytics and intelligent data exploration.
+A data analysis project built with Amazon PartyRock that transforms datasets into meaningful insights, trends, patterns, and structured reports through interactive analytics and intelligent data exploration.
 
-![AWS](https://img.shields.io/badge/AWS-Cloud-orange)
-![PartyRock](https://img.shields.io/badge/Built%20With-PartyRock-blue)
-![Analytics](https://img.shields.io/badge/Data-Analytics-green)
-
+<p align="center">
+  <img src="https://img.shields.io/badge/AWS-Cloud-orange" />
+  <img src="https://img.shields.io/badge/Built%20With-PartyRock-blue" />
+  <img src="https://img.shields.io/badge/Data-Analytics-green" />
+  <img src="https://img.shields.io/badge/Status-Completed-success" />
+</p>
 
 ---
 

@@ -99,15 +99,11 @@ What patterns emerge from the data analysis?
 
 ### Body Measurement Dataset
 
-The project uses a body measurement dataset to demonstrate:
-
 - Data exploration
 - Trend identification
 - Correlation analysis
 - Statistical reporting
 - Insight generation
-
-The dataset was analyzed using PartyRock's built-in data analysis capabilities to uncover meaningful patterns and observations.
 
 ---
 
@@ -122,8 +118,6 @@ The dataset was analyzed using PartyRock's built-in data analysis capabilities t
 ---
 
 ## 🎓 Learning Outcomes
-
-Through this project I learned:
 
 - Data Analysis Fundamentals
 - Dataset Exploration Techniques

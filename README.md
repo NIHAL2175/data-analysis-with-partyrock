@@ -69,17 +69,17 @@ The objective of this project is to showcase how Generative AI can simplify data
 ## 💡 Example Analysis Questions
 
 ```text
-What trends can be identified in this dataset?
+1. Generate a statistical summary of all body measurements including height, chest, waist, hip, thigh, calf, bicep, wrist, arm length, and leg length. Include averages, minimums, maximums, standard deviations, and ranges in a structured table.
 
-Generate a summary table of key statistics.
+2. Identify the strongest correlations between body measurements. Analyze relationships between height, chest, waist, hip, arm length, leg length, thigh, calf, and bicep measurements. Present the results in a correlation table and explain the key relationships.
 
-Identify any outliers within the dataset.
+3. Analyze the dataset and identify significant patterns and trends among body measurements. Highlight recurring characteristics, common body measurement ranges, and any notable observations across the population.
 
-What relationships exist between the variables?
+4. Detect and explain any outliers or unusual body measurements in the dataset. Identify records that significantly differ from the overall averages and summarize their potential impact on the analysis.
 
-Provide the top insights from the dataset.
+5. Calculate body proportion ratios including leg-length-to-height ratio, arm-length-to-height ratio, chest-to-waist ratio, hip-to-waist ratio, and other relevant body proportion metrics. Present the findings in a structured table with interpretations.
 
-What patterns emerge from the data analysis?
+6. Using the results from the previous five analyses, generate a comprehensive final analysis report in table format. Include statistical summaries, correlation analysis, patterns and trends, outlier detection, body proportion analysis, key insights, observations, and actionable conclusions in a single detailed report suitable for export as a CSV file.
 ```
 
 ---

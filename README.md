@@ -4,7 +4,6 @@
   <img src="https://img.shields.io/badge/AWS-Cloud-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/BUILT%20WITH-PartyRock-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/DATA-Analytics-green?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/STATUS-Completed-success?style=for-the-badge" />
 </p>
 
 ---

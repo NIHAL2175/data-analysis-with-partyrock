@@ -1,10 +1,10 @@
 # 📊 Data Analysis with PartyRock
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AWS-Cloud-orange" />
-  <img src="https://img.shields.io/badge/Built%20With-PartyRock-blue" />
-  <img src="https://img.shields.io/badge/Data-Analytics-green" />
-  <img src="https://img.shields.io/badge/Status-Completed-success" />
+  <img src="https://img.shields.io/badge/AWS-Cloud-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/BUILT%20WITH-PartyRock-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/DATA-Analytics-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-Completed-success?style=for-the-badge" />
 </p>
 
 ---

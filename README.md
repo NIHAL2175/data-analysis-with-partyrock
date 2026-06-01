@@ -5,7 +5,7 @@
 ![AWS](https://img.shields.io/badge/AWS-Cloud-orange)
 ![PartyRock](https://img.shields.io/badge/Built%20With-PartyRock-blue)
 ![Analytics](https://img.shields.io/badge/Data-Analytics-green)
-![Status](https://img.shields.io/badge/Status-Completed-success)
+
 
 ---
 
@@ -133,18 +133,6 @@ Through this project I learned:
 - Insight Generation
 - Prompt Engineering for Analytics
 - Amazon PartyRock Data Workflows
-
----
-
-## 👨‍💻 Author
-
-### Nihal N
-
-🔗 LinkedIn:  
-https://www.linkedin.com/in/nihal-n-cse/
-
-🔗 GitHub:  
-https://github.com/NIHAL2175
 
 ---
 

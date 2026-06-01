@@ -10,9 +10,9 @@
 
 ## 🌟 About The Project
 
-Data Analysis with PartyRock demonstrates how Amazon PartyRock can be used to analyze datasets, identify patterns, uncover trends, and generate meaningful insights through natural language prompts.
+Data Analysis with PartyRock demonstrates how Amazon PartyRock can be used to analyze datasets, identify patterns, uncover trends and generate meaningful insights through natural language prompts.
 
-The project focuses on transforming raw data into understandable information that helps users make informed decisions. By leveraging PartyRock's data analysis capabilities, users can explore datasets, discover correlations, detect anomalies, and generate comprehensive reports without requiring advanced analytical expertise.
+The project focuses on transforming raw data into understandable information that helps users make informed decisions. By leveraging PartyRock's data analysis capabilities, users can explore datasets, discover correlations, detect anomalies and generate comprehensive reports without requiring advanced analytical expertise.
 
 The objective of this project is to showcase how Generative AI can simplify data exploration and accelerate the process of extracting valuable insights from structured datasets.
 
